@@ -1,0 +1,15 @@
+@keyframes showup {
+  0% {
+    scale: 0;
+  }
+  60% {
+    scale: 1.2;
+  }
+  100% {
+    scale: 1;
+  }
+}
+
+header .modal {
+  animation: showup 0.77s 1;
+}
